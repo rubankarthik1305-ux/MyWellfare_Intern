@@ -1,0 +1,264 @@
+[
+  {
+    "id": "eshram",
+    "category": "government_scheme",
+    "title": "e-Shram Portal Registration",
+    "title_hi": "ई-श्रम पोर्टल पंजीकरण",
+    "ministry": "Ministry of Labour and Employment",
+    "summary": "National database for unorganised workers providing a Universal Account Number (UAN) and accidental death/disability insurance cover under PMSBY (up to Rs 2 lakh).",
+    "summary_hi": "असंगठित श्रमिकों के लिए राष्ट्रीय डेटाबेस, जो यूनिवर्सल अकाउंट नंबर (UAN) और PMSBY के तहत दुर्घटना बीमा (2 लाख रुपये तक) प्रदान करता है।",
+    "benefits": [
+      "12-digit Universal Account Number (UAN) valid across India",
+      "Accidental death and permanent disability cover up to Rs 2,00,000 (linked with PMSBY)",
+      "Easier delivery of social security and welfare schemes"
+    ],
+    "eligibility_rules": {
+      "min_age": 16,
+      "max_age": 59,
+      "occupations": ["daily_wage", "artisan", "gig_delivery", "self_employed", "domestic_worker", "construction", "agriculture", "other_informal"],
+      "max_annual_income": null,
+      "notes": "Must be an unorganised worker and not a member of EPFO/ESIC or an income tax payer."
+    },
+    "required_documents": [
+      "Aadhaar number (for self-registration on official portal only—never share here)",
+      "Active mobile number linked with Aadhaar",
+      "Bank account details (IFSC & account number for portal registration)"
+    ],
+    "application_steps": [
+      "Visit the official e-Shram portal or your nearest Common Service Centre (CSC).",
+      "Select 'Register on e-Shram' and enter your Aadhaar-linked mobile number.",
+      "Verify OTP on the official portal and fill in your occupation, skill, and bank details.",
+      "Download your e-Shram UAN card."
+    ],
+    "official_url": "https://eshram.gov.in"
+  },
+  {
+    "id": "pm-sym",
+    "category": "government_scheme",
+    "title": "Pradhan Mantri Shram Yogi Maandhan (PM-SYM)",
+    "title_hi": "प्रधानमंत्री श्रम योगी मानधन योजना (PM-SYM)",
+    "ministry": "Ministry of Labour and Employment",
+    "summary": "Voluntary and contributory pension scheme for unorganised workers guaranteeing a minimum monthly pension of Rs 3,000 after age 60.",
+    "summary_hi": "असंगठित श्रमिकों के लिए स्वैच्छिक पेंशन योजना, जिसमें 60 वर्ष की आयु के बाद न्यूनतम 3,000 रुपये मासिक पेंशन मिलती है।",
+    "benefits": [
+      "Assured minimum monthly pension of Rs 3,000 after attaining age 60",
+      "Matching contribution by the Central Government",
+      "50% family pension to spouse in case of subscriber's death"
+    ],
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 40,
+      "occupations": ["daily_wage", "artisan", "gig_delivery", "self_employed", "domestic_worker", "construction", "other_informal"],
+      "max_annual_income": 180000,
+      "notes": "Monthly income must be Rs 15,000 or less (Rs 1,80,000/year). Should not be covered under NPS, ESIC, or EPFO."
+    },
+    "required_documents": [
+      "Aadhaar Card (for CSC/portal verification)",
+      "Savings bank account / Jan Dhan account with IFSC",
+      "e-Shram UAN (helpful if already registered)"
+    ],
+    "application_steps": [
+      "Visit your nearest Common Service Centre (CSC) or register via the official Maandhan portal.",
+      "Provide basic details and complete Aadhaar authentication on the official portal.",
+      "Pay the first monthly contribution in cash (Rs 55 to Rs 200 depending on entry age).",
+      "Collect your Shram Yogi Pension Account Number card."
+    ],
+    "official_url": "https://maandhan.in"
+  },
+  {
+    "id": "pm-svanidhi",
+    "category": "financial_loan",
+    "title": "PM SVANidhi (Street Vendor Micro-Credit Scheme)",
+    "title_hi": "पीएम स्वनिधि (स्ट्रीट वेंडर माइक्रो-क्रेडिट योजना)",
+    "ministry": "Ministry of Housing and Urban Affairs",
+    "summary": "Collateral-free working capital micro-loans for urban street vendors starting at Rs 10,000, scaling to Rs 20,000 and Rs 50,000 on timely repayment, with 7% interest subsidy.",
+    "summary_hi": "शहरी रेहड़ी-पटरी वालों के लिए बिना गारंटी कार्यशील पूंजी ऋण (10,000 रुपये से शुरू, समय पर चुकाने पर 20,000 और 50,000 रुपये तक) और 7% ब्याज सब्सिडी।",
+    "benefits": [
+      "Collateral-free working capital loan: 1st tranche Rs 10,000, 2nd Rs 20,000, 3rd Rs 50,000",
+      "7% per annum interest subsidy credited directly to bank account",
+      "Cashback incentives on digital UPI transactions"
+    ],
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 70,
+      "occupations": ["self_employed", "street_vendor", "daily_wage"],
+      "max_annual_income": null,
+      "notes": "For street vendors/hawkers engaged in vending in urban areas (with Certificate of Vending or Letter of Recommendation from ULB/TVC)."
+    },
+    "required_documents": [
+      "Certificate of Vending / ID Card issued by Urban Local Body (or Letter of Recommendation)",
+      "Aadhaar Card & Voter ID (for official portal KYC)",
+      "Active bank account"
+    ],
+    "application_steps": [
+      "Visit the official PM SVANidhi portal or approach a nearby CSC / lending bank.",
+      "Check vendor eligibility category and submit the online application.",
+      "If you lack a vending certificate, apply for a Letter of Recommendation (LoR) via the portal.",
+      "Once approved by the bank, the working capital loan is disbursed to your account."
+    ],
+    "official_url": "https://pmsvanidhi.mohua.gov.in"
+  },
+  {
+    "id": "pm-vishwakarma",
+    "category": "government_scheme",
+    "title": "PM Vishwakarma Scheme for Traditional Artisans",
+    "title_hi": "पीएम विश्वकर्मा योजना (पारंपरिक कारीगरों के लिए)",
+    "ministry": "Ministry of Micro, Small and Medium Enterprises",
+    "summary": "End-to-end support for traditional artisans and craftspeople across 18 trades (carpenter, blacksmith, mason, tailor, barber, cobbler, potter, etc.) including skill training, Rs 15,000 toolkit grant, and collateral-free loans.",
+    "summary_hi": "18 पारंपरिक व्यवसायों (बढ़ई, लोहार, राजमिस्त्री, दर्जी, नाई, मोची, कुम्हार आदि) के कारीगरों के लिए कौशल प्रशिक्षण, 15,000 रुपये टूलकिट सहायता और बिना गारंटी ऋण।",
+    "benefits": [
+      "PM Vishwakarma Certificate & ID Card",
+      "Skill training with Rs 500/day stipend",
+      "Toolkit incentive up to Rs 15,000 via e-voucher",
+      "Collateral-free enterprise loan up to Rs 1 lakh (1st tranche) and Rs 2 lakh (2nd tranche) at 5% interest"
+    ],
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 70,
+      "occupations": ["artisan", "self_employed", "construction"],
+      "max_annual_income": null,
+      "notes": "Artisan or craftsperson working with hands and tools in one of the 18 notified traditional trades; only one member per family."
+    },
+    "required_documents": [
+      "Aadhaar Card & Mobile Number (for CSC biometric verification)",
+      "Bank Account Details",
+      "Ration Card (if available)"
+    ],
+    "application_steps": [
+      "Visit your nearest Common Service Centre (CSC) with Aadhaar and bank passbook.",
+      "Complete biometric verification and register under your specific traditional trade.",
+      "Verification is completed by the Gram Panchayat / Urban Local Body and District Committee.",
+      "Attend basic 5-7 day skill training to receive the toolkit voucher and become eligible for the 5% loan."
+    ],
+    "official_url": "https://pmvishwakarma.gov.in"
+  },
+  {
+    "id": "pm-mudra",
+    "category": "financial_loan",
+    "title": "Pradhan Mantri Mudra Yojana (PMMY) - Shishu / Kishore",
+    "title_hi": "प्रधानमंत्री मुद्रा योजना (PMMY) - शिशु / किशोर ऋण",
+    "ministry": "Ministry of Finance",
+    "summary": "Collateral-free business loans for small/micro enterprises, gig workers buying delivery vehicles/tools, tailors, and self-employed workers. Shishu covers up to Rs 50,000; Kishore covers Rs 50,001 to Rs 5 lakh.",
+    "summary_hi": "छोटे व्यवसायियों, कारीगरों और स्व-रोजगार श्रमिकों (जैसे डिलीवरी वाहन या उपकरण खरीदने) के लिए बिना गारंटी व्यापार ऋण। शिशु श्रेणी में 50,000 रुपये तक।",
+    "benefits": [
+      "No collateral or third-party guarantee required",
+      "Shishu loan up to Rs 50,000 for starting or expanding micro-work",
+      "Kishore loan from Rs 50,001 up to Rs 5,00,000"
+    ],
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 65,
+      "occupations": ["self_employed", "artisan", "gig_delivery", "street_vendor"],
+      "max_annual_income": null,
+      "notes": "Any Indian citizen with a viable non-farm income-generating business plan and no previous loan default."
+    },
+    "required_documents": [
+      "Identity & Address proof (Aadhaar/Voter ID)",
+      "Quotation for tools, machinery, or delivery vehicle (if applicable)",
+      "2 passport-size photographs and bank statement"
+    ],
+    "application_steps": [
+      "Prepare a simple 1-page summary of your work/business and equipment cost.",
+      "Apply online through the official JanSamarth portal or visit your nearest Public/Private Sector Bank or Microfinance Institution.",
+      "Submit KYC and business proof at the bank branch.",
+      "Track loan sanction on JanSamarth."
+    ],
+    "official_url": "https://www.jansamarth.in"
+  },
+  {
+    "id": "pmkvy-skill-india",
+    "category": "skill_course",
+    "title": "Skill India Digital / PMKVY 4.0 Free Training",
+    "title_hi": "स्किल इंडिया डिजिटल / PMKVY 4.0 मुफ्त प्रशिक्षण",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "summary": "Free short-term skill training and Recognition of Prior Learning (RPL) certification across electrical, plumbing, construction, logistics, tailoring, beauty, and digital delivery skills.",
+    "summary_hi": "इलेक्ट्रिकल, प्लंबिंग, निर्माण, लॉजिस्टिक्स, सिलाई और डिलीवरी कौशल में मुफ्त प्रशिक्षण और सरकारी प्रमाणपत्र।",
+    "benefits": [
+      "100% free training and assessment",
+      "Government-recognised NSQF skill certificate (improves gig & contractor pay)",
+      "Recognition of Prior Learning (RPL) fast-track certification for experienced workers"
+    ],
+    "eligibility_rules": {
+      "min_age": 15,
+      "max_age": 45,
+      "occupations": ["daily_wage", "artisan", "gig_delivery", "self_employed", "construction", "domestic_worker", "other_informal"],
+      "max_annual_income": null,
+      "notes": "Open to unemployed youth and informal workers seeking formal certification or upskilling."
+    },
+    "required_documents": [
+      "Aadhaar Card / Identity proof",
+      "Bank account details (for any applicable training stipend/DBT)",
+      "Passport-size photo"
+    ],
+    "application_steps": [
+      "Visit the official Skill India Digital Hub portal or download the Skill India Digital app.",
+      "Search for 'Free Courses' or 'PMKVY Training Centres' near your district/PIN code.",
+      "Enrol in a trade matching your interest (e.g., Electrician, Two-Wheeler Technician, Logistics).",
+      "Complete training and assessment to receive your digital certificate."
+    ],
+    "official_url": "https://www.skillindiadigital.gov.in"
+  },
+  {
+    "id": "ayushman-pmjay",
+    "category": "government_scheme",
+    "title": "Ayushman Bharat - PM-JAY Health Cover",
+    "title_hi": "आयुष्मान भारत - पीएम जन आरोग्य स्वास्थ्य बीमा",
+    "ministry": "Ministry of Health and Family Welfare",
+    "summary": "Cashless secondary and tertiary hospitalisation cover of up to Rs 5 lakh per family per year at empanelled public and private hospitals.",
+    "summary_hi": "सूचीबद्ध सरकारी और निजी अस्पतालों में प्रति परिवार प्रति वर्ष 5 लाख रुपये तक का कैशलेस इलाज।",
+    "benefits": [
+      "Up to Rs 5,00,000 per family per year for hospitalisation",
+      "Covers pre-existing diseases from day one",
+      "Cashless and paperless treatment across India"
+    ],
+    "eligibility_rules": {
+      "min_age": 0,
+      "max_age": 100,
+      "occupations": ["daily_wage", "artisan", "gig_delivery", "self_employed", "domestic_worker", "construction", "agriculture", "other_informal"],
+      "max_annual_income": 250000,
+      "notes": "Eligibility is based on SECC-2011 / Ration Card / State health database criteria (and all citizens aged 70+)."
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Ration Card / Family ID (for eligibility lookup on official portal)"
+    ],
+    "application_steps": [
+      "Check your family's eligibility on the official PM-JAY Beneficiary portal using your mobile number.",
+      "If listed, complete e-KYC at a CSC or Ayushman Mitra desk at any empanelled hospital.",
+      "Download your Ayushman Card."
+    ],
+    "official_url": "https://beneficiary.nha.gov.in"
+  },
+  {
+    "id": "ncs-portal",
+    "category": "employment_gig",
+    "title": "National Career Service (NCS) & Local Job Matching",
+    "title_hi": "नेशनल करियर सर्विस (NCS) और स्थानीय रोजगार खोज",
+    "ministry": "Ministry of Labour and Employment",
+    "summary": "Official government employment portal connecting blue-collar, gig, driver, security, technician, and artisan workers with verified local employers and job fairs.",
+    "summary_hi": "ड्राइवर, सिक्योरिटी गार्ड, तकनीशियन, कारीगर और डिलीवरी वर्कर को सत्यापित स्थानीय नियोक्ताओं और रोजगार मेलों से जोड़ने वाला सरकारी पोर्टल।",
+    "benefits": [
+      "Free job seeker registration and verified local job alerts",
+      "Direct access to District Employment Exchanges and Rozgar Melas",
+      "Zero middleman or placement fees"
+    ],
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 65,
+      "occupations": ["daily_wage", "artisan", "gig_delivery", "self_employed", "domestic_worker", "construction", "other_informal"],
+      "max_annual_income": null,
+      "notes": "Open to all job seekers aged 18+ across India."
+    },
+    "required_documents": [
+      "Active mobile number",
+      "Basic ID proof (Aadhaar/PAN/e-Shram UAN) for profile verification on portal"
+    ],
+    "application_steps": [
+      "Visit the official National Career Service (NCS) portal or your District Employment Exchange.",
+      "Register as a 'Jobseeker' using your mobile number and e-Shram UAN (if available).",
+      "Filter jobs by your city/district, skill (e.g., Driver, Electrician, Delivery), and salary.",
+      "Apply directly or attend listed local Rozgar Melas."
+    ],
+    "official_url": "https://www.ncs.gov.in"
+  }
+]
